@@ -17,7 +17,7 @@
     "generate:icons": "python scripts/generate-icons.py"
   },
   "dependencies": {
-    "expo": "~51.0.28",
+    "expo": "~58.1.1",
     "expo-file-system": "~17.0.1",
     "expo-status-bar": "~1.12.1",
     "lucide-react": "^1.45.0",
